@@ -1,0 +1,15 @@
+# NAME: Muse
+# AUTHOR: JJBTC0828
+# REPO: https://github.com/JJBTC0828/ios_rule_script
+# UPDATED: 2026-11-30 08:42:00
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,hatch.club
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
